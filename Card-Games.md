@@ -9,3 +9,10 @@ If an object has this property it is indicating that it respects the specificati
     # ...
     mud:implementsSpecification <https://raw.githubusercontent.com/Multi-User-Domain/vocab/main/mudcard.ttl#playableCard> .
 ```
+
+### mudcard properties
+
+After indicating that the resource is playable as a card, it can have the following properties:
+
+`mudcard:description`: an _optional_ description (`xsd:string`) which describes the effects of playing the card
+`foaf:depiction`: an _optional_ depiction of the card. Borrowed from the vocabulary [Friend of a Friend](http://xmlns.com/foaf/0.1/)
