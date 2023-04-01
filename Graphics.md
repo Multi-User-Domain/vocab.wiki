@@ -16,6 +16,10 @@ However the most flexible design involves providing endpoints which is able to _
 
 Each action (e.g. movement) can have an animation associated with it. The animation is concerned with the instructions for graphical representation of the action
 
+```turtle
+# TODO : full example
+```
+
 ## Art Style Negotiation
 
 `mud:ArtStyle` is a subclass of `mud:Specification` which indicates the compatibility between games of different artistic styles in graphics. The objective is to allow the game to prioritise graphical representations more consistent with its themes. As with other kinds of mud:Specification, a demo and spec on negotiating this is TODO
