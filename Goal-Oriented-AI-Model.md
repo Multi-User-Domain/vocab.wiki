@@ -1,0 +1,1 @@
+In [SimPolis](https://github.com/Multi-User-Domain/SimPolis) we set about designing an AI model which would be simple and flexible for deciding an agents automated behaviours
